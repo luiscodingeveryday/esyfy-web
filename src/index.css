@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ajustes base globales, mínimos a propósito: el resto del estilo vive
+   en clases de Tailwind dentro de cada componente. */
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-esyfy-void text-esyfy-ice antialiased;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  /* Foco de teclado visible y consistente con la paleta de marca,
+     en vez del contorno azul por defecto del navegador. */
+  :focus-visible {
+    outline-color: #0cd5f4;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
