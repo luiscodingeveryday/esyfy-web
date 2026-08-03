@@ -7,7 +7,7 @@ export const siteConfig = {
   brand: 'ESYFY',
   brandSuffix: 'software',
   // Bio corta que aparece bajo el logo. Ajusta el mensaje a tu servicio actual.
-  tagline: 'Automatización, WhatsApp & CRM para negocios que no quieren perder ventas',
-  eyebrow: 'SYS.LINKS // v1.0',
-  footerNote: 'Cúcuta, Colombia · Latinoamérica',
+  tagline: 'Automatización de mensajes de atención al cliente, inventario, desarrollo de sistemas a medida para negocios en Latinoamérica. Contáctanos por tu canal preferido.',
+  eyebrow: 'ESYFY software',
+  footerNote: 'San Cristóbal, Táchira · Latinoamérica',
 }
